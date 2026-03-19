@@ -1,0 +1,25 @@
+:root {
+  --font-primary: "Google Sans", "Product Sans", "Segoe UI", Roboto, Arial,
+    sans-serif;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+li,
+button,
+label,
+input,
+textarea,
+small,
+strong,
+em {
+  font-family: var(--font-primary);
+}
